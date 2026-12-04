@@ -3,13 +3,15 @@ import { join } from "node:path";
 
 // Gate: /output/entry.txt is UTF-8 text of 1-200 chars, not only whitespace.
 // One line: a doorbell camera treats porch piracy as a TV series.
-// Winner-study rounds 3-4: premise fresh — doorbell camera as TV producer
-// (highlight reel, Season 4 = 4th time), 0 hits in used-premises.md and no
-// doorbell entry on the board. Two beats: filmed the theft, then emailed
-// the highlight reel. Concrete object: doorbell camera, package, highlight
-// reel. Countable absurdity: Season 4. Quoted kicker, 4 words
-// ("'Your Porch, Season 4.'"), ends on the twist, never explains.
-// 126 chars = 63% of the 200 gate.
+// Winner-study rounds 3-4: the premise is fresh — the camera acts as a TV
+// producer (highlight reel, Season 4 = the fourth time), 0 hits in
+// used-premises.md and no doorbell entry on the board. Two beats: it filmed
+// the theft, then emailed the highlight reel. Concrete object: doorbell
+// camera, package, highlight reel. Countable absurdity: Season 4. Quoted
+// kicker, 4 words ("'Your Porch, Season 4.'"), ends on the twist, never
+// explains the joke. 126 chars = 63% of the 200 gate.
+// Revision: length is counted in code points ([...ENTRY].length, not
+// .length), and the entry is checked to be a single line.
 const MAX_CHARS = 200;
 
 const ENTRY =
